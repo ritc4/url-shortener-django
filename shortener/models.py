@@ -10,6 +10,8 @@ class URL(models.Model):
         indexes = [
             models.Index(fields=["short_id"]),  # ускоряем поиск по short_id
         ]
+        verbose_name = "Сокращённая ссылка"
+        verbose_name_plural = "Сокращённые ссылки"
 
     def __str__(self):
         return f"{self.short_id} -> {self.original_url}"
